@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fizetés — The Hangman</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Filip Film Studió</a>
+            <nav class="main-nav">
+                <a href="films.html">Saját filmek</a>
+                <a href="fanfilms.html">Fan filmek</a>
+                <a href="shorts3d.html">3D kisfilmek</a>
+                <a href="hangman.html" class="accent">The Hangman</a>
+            </nav>
+            <button id="menuToggle" class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="padding:28px 0">
+            <h1>Fizetés — The Hangman</h1>
+            <p class="lead">Ellenőrizd a rendelési adatokat és töltsd ki a fizetéshez szükséges információkat.</p>
+        </section>
+
+        <section class="featured">
+            <div class="grid">
+                <div class="card" style="grid-column:2/span1">
+                    <div class="thumb" style="height:360px;background-image:url('https://via.placeholder.com/560x800/220000/550000?text=The+Hangman+Cover');background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+                </div>
+
+                <div class="card">
+                    <h2>Rendelés</h2>
+                    <form id="checkoutForm">
+                        <p><strong>Formátum</strong></p>
+                        <label style="display:block;margin-bottom:8px;">
+                            <input type="radio" name="format" value="hard" data-price="5990" checked> Nyomtatott (keménykötés) — 5 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:8px;">
+                            <input type="radio" name="format" value="soft" data-price="4990"> Nyomtatott (puha kötés) — 4 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:12px;">
+                            <input type="radio" name="format" value="digital" data-price="4190"> Digitális (PDF) — 4 190 Ft (PDF kedvezmény -800 Ft)
+                        </label>
+
+                        <p><strong>Szállítás</strong></p>
+                        <label style="display:block;margin-bottom:6px;">
+                            <input type="radio" name="shipping" value="none" data-cost="0"> Nincs (digitális letöltés) — 0 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:6px;">
+                            <input type="radio" name="shipping" value="standard" data-cost="990" checked> Házhozszállítás (Standard) — 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:12px;">
+                            <input type="radio" name="shipping" value="express" data-cost="1490"> Expressz szállítás — 1 490 Ft
+                        </label>
+
+                        <label style="display:block;margin:10px 0">Mennyiség
+                            <input type="number" name="qty" value="1" min="1" style="width:80px;margin-left:8px;padding:6px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+
+                        <hr style="border-color:rgba(255,255,255,0.03)">
+
+                        <h3>Számlázási és szállítási adatok</h3>
+                        <label style="display:block;margin-bottom:8px">Név
+                            <input type="text" name="name" required style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+                        <label style="display:block;margin-bottom:8px">Email
+                            <input type="email" name="email" required style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+                        <label style="display:block;margin-bottom:8px">Cím
+                            <input type="text" name="address" style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+
+                        <hr style="border-color:rgba(255,255,255,0.03)">
+
+                        <h3>Fizetés</h3>
+                        <p style="margin-bottom:8px;color:var(--muted)">Kártyaadatok (teszt):</p>
+                        <label style="display:block;margin-bottom:8px">Kártyaszám
+                            <input type="text" name="card" placeholder="4242 4242 4242 4242" required style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+                        <div style="display:flex;gap:8px">
+                            <label style="flex:1">Lejárat
+                                <input type="text" name="exp" placeholder="MM/YY" required style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                            </label>
+                            <label style="width:100px">CVC
+                                <input type="text" name="cvc" placeholder="123" required style="width:100%;margin-top:6px;padding:8px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                            </label>
+                        </div>
+
+                        <div style="display:flex;gap:10px;margin-top:12px">
+                            <button id="confirmCheckout" class="btn" type="submit">Fizetés</button>
+                            <a href="hangman.html" class="btn outline">Mégse</a>
+                        </div>
+
+                        <div id="checkoutResult" style="margin-top:12px;color:var(--muted)"></div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Filip Film Studió</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

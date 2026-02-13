@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fan filmek — Filip Film Studió</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Filip Film Studió</a>
+            <nav class="main-nav">
+                <a href="films.html">Saját filmek</a>
+                <a href="fanfilms.html" class="accent">Fan filmek</a>
+                <a href="shorts3d.html">3D kisfilmek</a>
+                <a href="hangman.html">The Hangman</a>
+            </nav>
+            <button id="menuToggle" class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="padding:36px 0">
+            <div class="hero-inner">
+                <h1>Fan filmek</h1>
+                <p class="lead">Rajongói alkotások, tribute darabok és crossover videók. Kattints a bélyegképre a megtekintéshez.</p>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Fan filmek</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_A" style="background-image:url('https://via.placeholder.com/560x315/220000/550000?text=Fan+Film+1');"></div>
+                    <h3>Fan Film 1</h3>
+                    <p>Rövid leírás.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_B" style="background-image:url('https://via.placeholder.com/560x315/220000/550000?text=Fan+Film+2');"></div>
+                    <h3>Fan Film 2</h3>
+                    <p>Rövid leírás.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_C" style="background-image:url('https://via.placeholder.com/560x315/220000/550000?text=Fan+Film+3');"></div>
+                    <h3>Fan Film 3</h3>
+                    <p>Rövid leírás.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Filip Film Studió</p>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close">✕</button>
+            <div class="video-wrap">
+                <iframe id="modalIframe" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

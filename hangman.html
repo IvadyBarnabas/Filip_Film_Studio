@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Hangman — Filip Film Studió</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Filip Film Studió</a>
+            <nav class="main-nav">
+                <a href="films.html">Saját filmek</a>
+                <a href="fanfilms.html">Fan filmek</a>
+                <a href="shorts3d.html">3D kisfilmek</a>
+                <a href="hangman.html" class="accent">The Hangman</a>
+            </nav>
+            <button id="menuToggle" class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="padding:36px 0">
+            <div class="hero-inner">
+                <h1>The Hangman — Képregény</h1>
+                <p class="lead">Itt lesz a The Hangman képregény termékoldala. A tartalmat később töltjük fel; az oldal felépítése kész egy webshop-szerű vásárlási folyamathoz.</p>
+            </div>
+        </section>
+
+        <section class="featured">
+            <div class="grid">
+                <div class="card" style="grid-column:2/span1">
+                    <div class="thumb" style="height:360px;background-image:url('https://via.placeholder.com/560x800/220000/550000?text=The+Hangman+Cover');background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+                </div>
+
+                <div class="card">
+                    <h2>The Hangman — Termék</h2>
+                    <p><strong>Formátum</strong></p>
+                    <form id="buyForm">
+                        <label style="display:block;margin-bottom:8px;">
+                            <input type="radio" name="format" value="hard" data-price="5990" checked> Nyomtatott (keménykötés) — 5 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:8px;">
+                            <input type="radio" name="format" value="soft" data-price="4990"> Nyomtatott (puha kötés) — 4 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:12px;">
+                            <input type="radio" name="format" value="digital" data-price="4190"> Digitális (PDF) — 4 190 Ft (PDF kedvezmény -800 Ft)
+                        </label>
+
+                        <p><strong>Válassz szállítást</strong></p>
+                        <label style="display:block;margin-bottom:6px;">
+                            <input type="radio" name="shipping" value="none" data-cost="0"> Nincs (digitális letöltés) — 0 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:6px;">
+                            <input type="radio" name="shipping" value="standard" data-cost="990" checked> Házhozszállítás (Standard) — 990 Ft
+                        </label>
+                        <label style="display:block;margin-bottom:12px;">
+                            <input type="radio" name="shipping" value="express" data-cost="1490"> Expressz szállítás — 1 490 Ft
+                        </label>
+
+                        <label style="display:block;margin:10px 0">Mennyiség
+                            <input type="number" name="qty" value="1" min="1" style="width:80px;margin-left:8px;padding:6px;border-radius:6px;background:#120606;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">
+                        </label>
+
+                        <div style="margin-top:12px;color:var(--muted)">
+                            <p><strong>Részösszeg:</strong> <span id="priceBase">0 Ft</span></p>
+                            <p><strong>Szállítás:</strong> <span id="priceShip">0 Ft</span></p>
+                            <p style="font-size:18px"><strong>Végösszeg:</strong> <span id="priceFinal" style="font-weight:800;color:#fff">0 Ft</span></p>
+                        </div>
+
+                        <div style="display:flex;gap:10px;margin-top:14px">
+-                            <button id="addToCart" class="btn" type="button">Kosárba</button>
+-                            <button id="buyNow" class="btn outline" type="button">Megveszem</button>
++                            <button id="goToCheckout" class="btn" type="button">Megveszem</button>
+                        </div>
+
+                        <p style="margin-top:12px;color:var(--muted);font-size:14px">A fizetés a következő oldalon történik.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Filip Film Studió</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

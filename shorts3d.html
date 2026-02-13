@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3D kisfilmek — Filip Film Studió</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Filip Film Studió</a>
+            <nav class="main-nav">
+                <a href="films.html">Saját filmek</a>
+                <a href="fanfilms.html">Fan filmek</a>
+                <a href="shorts3d.html" class="accent">3D kisfilmek</a>
+                <a href="hangman.html">The Hangman</a>
+            </nav>
+            <button id="menuToggle" class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="padding:36px 0">
+            <div class="hero-inner">
+                <h1>3D kisfilmek</h1>
+                <p class="lead">Rövid 3D animációk, technikai demók és kísérleti jelenetek.</p>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>3D animációk</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_Z" style="background-image:url('kepek/teszt.png');"></div>
+                    <h3>Miku VS Springtrap</h3>
+                    <p>Miku harca Springtrap ellen.</p>
+                    <a class="btn small" href="https://youtu.be/Rz8gFa5UoOk?si=yDx1t-jElnP8iptJ">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_X" style="background-image:url('kepek/teszt3.png');"></div>
+                    <h3>The Marionette</h3>
+                    <p>Az éjjeliőr figyelmetlensége miatt kiszabadul Puppet a Marionette.</p>
+                    <a class="btn small" href="https://youtu.be/VF3QcK7G1Ww?si=H_eELRtCIP2l7TBr">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_Y" style="background-image:url('kepek/teszt2.png');"></div>
+                    <h3>William's Secret</h3>
+                    <p>Phone Guy értesíti Williamt az új éjjeli őrről, akit meg akar ölni.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_W" style="background-image:url('kepek/teszt5.png');"></div>
+                    <h3>Fnaf: First Day</h3>
+                    <p>Az éjjeli őr első éjszakája a robotállatokkal.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_W" style="background-image:url('kepek/stteszt.png');"></div>
+                    <h3>Stranger Things: FanFilm</h3>
+                    <p>Egy ijedt lány az Upside Downba kerül egy Demogorgonnal.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" data-video="VIDEO_ID_W" style="background-image:url('kepek/ghostteszt.png');"></div>
+                    <h3>Scream: Fan Film</h3>
+                    <p>Ghostface egy ijedt lány életére tör az éjszaka közepén.</p>
+                    <a class="btn small" href="#">Megnézem</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Filip Film Studió</p>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close">✕</button>
+            <div class="video-wrap">
+                <iframe id="modalIframe" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

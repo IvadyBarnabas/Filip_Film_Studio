@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Comic Dubs - Filip Film Studió</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Filip Film Studió</a>
+            <nav class="main-nav">
+                <a href="films.html">Saját Filmek</a>
+                <a href="fanfilms.html">Fan Filmek</a>
+                <a href="comic_dubs.html" class="accent">Comic Dubs</a>
+                <a href="hangman.html">The Hangman</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1>Comic Dubs</h1>
+                <p class="lead">Szinkronizált képregények, hanggal és hangulattal.</p>
+            </div>
+        </section>
+
+        <section class="featured container">
+            <h2>Comic Dub Videók</h2>
+
+            <div class="grid">
+
+                <!-- VIDEO 1 -->
+                <article class="card">
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_1" target="_blank">
+                        <div class="thumb" style="background-image:url('comic_dub/hutao_mhunter_45.webp');"></div>
+                    </a>
+                    <h3>Hu Tao very helpful</h3>
+                    <p>By: mhunter_45</p>
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_1" target="_blank" class="btn small">Megnézem</a>
+                </article>
+
+                <!-- VIDEO 2 -->
+                <article class="card">
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank">
+                        <div class="thumb" style="background-image:url('https://img.youtube.com/vi/VIDEO_ID_2/maxresdefault.jpg');"></div>
+                    </a>
+                    <h3>Comic Dub #2</h3>
+                    <p>Egy másik történet hanggal.</p>
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank" class="btn small">Megnézem</a>
+                </article>
+
+                <!-- VIDEO 3 -->
+                <article class="card">
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank">
+                        <div class="thumb" style="background-image:url('https://img.youtube.com/vi/VIDEO_ID_3/maxresdefault.jpg');"></div>
+                    </a>
+                    <h3>Comic Dub #3</h3>
+                    <p>Sötétebb hangulatú dub.</p>
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank" class="btn small">Megnézem</a>
+                </article>
+
+                <!-- VIDEO 4 -->
+                <article class="card">
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_4" target="_blank">
+                        <div class="thumb" style="background-image:url('https://img.youtube.com/vi/VIDEO_ID_4/maxresdefault.jpg');"></div>
+                    </a>
+                    <h3>Comic Dub #4</h3>
+                    <p>Akció jelenet szinkronnal.</p>
+                    <a href="https://www.youtube.com/watch?v=VIDEO_ID_4" target="_blank" class="btn small">Megnézem</a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Filip Film Studió</p>
+        </div>
+    </footer>
+
+    <script>
+        // év automatikusan
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
